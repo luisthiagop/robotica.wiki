@@ -17,7 +17,7 @@ Para isso foram utilizados durante o projeto:
 ***
 
 Durante a disciplina o robô passou por diversos estágios, desde o simples controle dos motores, até o momento em que ele tem o auto-equilíbrio e a possibilidade de andar.
-1. controle dos motores para o robo andar mas sem ficar em pé;
+1. controle dos motores para o robô andar mas sem ficar em pé;
 2. implementação do sensor ultrassônico, possibilitando que ele evite bater em obstáculos enquanto anda;
 3. implementação do acelerômetro para equilíbrio;
 4. alteração para uso do PID para o equilíbrio. A partir desse ponto não é possível a utilização do ultrassônico.
